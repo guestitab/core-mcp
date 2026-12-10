@@ -18,3 +18,5 @@ to the server instance.
 Changes to widget templates must preserve HTML escaping of configuration and
 the origin checks for navigation, images and host messages. Specs use a local
 test host and make no live provider calls.
+
+PR titles and bodies follow the `coexist` skill (github.com/Paul-Bob/coexist).
